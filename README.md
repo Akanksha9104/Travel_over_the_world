@@ -1,21 +1,20 @@
-
 # 🌍 Travel Over The World
 
-Welcome to **Travel Over The World**, a responsive and attractive travel website designed to explore beautiful destinations around the world.
+Welcome to **Travel Over The World**, an attractive and user-friendly travel website designed to explore beautiful destinations around the world.
 
-This project provides users with information about popular travel destinations, exciting travel packages, essential travel services, and more through a visually appealing interface.
+This project provides users with information about popular travel destinations, exciting travel packages, and essential travel services through a visually appealing interface.
 
 ## 🏠 Homepage
 
 The homepage welcomes visitors with an attractive travel-themed background, navigation bar, search functionality, and a booking option.
 
-![Homepage](screenshots/home.webp)
+![Travel Homepage](screenshots/Screenshot%202025-08-11%20095938.png)
 
 ## ✈️ Travel Packages
 
 Explore different travel destinations and discover exciting packages from around the world.
 
-![Travel Packages](screenshots/packages.webp)
+![Travel Packages](screenshots/Screenshot%202025-08-11%20095946.png)
 
 ## 🌟 Our Services
 
@@ -28,31 +27,31 @@ The website highlights different travel-related services and facilities to make 
 - Fastest Travel
 - Adventures
 
-![Our Services](screenshots/services.webp)
+![Our Services](screenshots/Screenshot%202025-08-11%20095951.png)
 
 ## 🌎 About Us
 
 This section provides information about the travel agency, its working process, and travel-related information.
 
-![About Us](screenshots/about.webp)
+![About Us](screenshots/Screenshot%202025-08-11%20100003.png)
 
 ## 🔗 Footer Section
 
-The footer contains the website branding, travel tagline, social media icons, and copyright information.
+The footer contains website branding, a travel tagline, social media icons, and copyright information.
 
-![Footer](screenshots/footer.webp)
+![Footer](screenshots/Screenshot%202025-08-11%20100007.png)
 
 ## 🚀 Features
 
-- Attractive and user-friendly homepage.
-- Navigation bar with multiple sections.
-- Search functionality.
-- Travel booking section.
-- Popular travel destination packages.
-- Travel-related services.
-- About Us section.
-- Social media links.
-- Clean and visually appealing design.
+- Attractive and user-friendly homepage
+- Navigation bar with multiple sections
+- Search functionality
+- Travel booking section
+- Popular travel destination packages
+- Travel-related services
+- About Us section
+- Social media links
+- Clean and visually appealing design
 
 ## 🛠️ Technologies Used
 
@@ -65,7 +64,7 @@ The footer contains the website branding, travel tagline, social media icons, an
 
 The main objective of this project is to develop a user-friendly travel website that provides information about different destinations, travel packages, and essential travel services.
 
-It also helped me improve my frontend development skills and understand website layout design, styling, navigation, and webpage structuring.
+This project helped me improve my frontend development skills and understand website layout design, styling, navigation, and webpage structuring.
 
 ## 👩‍💻 Developed By
 
